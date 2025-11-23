@@ -1,0 +1,695 @@
+{
+  "user": [
+    {
+      "id": "1757658617159",
+      "email": "swayamparikh1@gmail.com",
+      "name": "Swayam Sachinbhai",
+      "password": "Parikh",
+      "status": "unblock"
+    },
+    {
+      "id": "1757658919910",
+      "email": "swayamparikh2@gmail.com",
+      "name": "Swayam Sachinbhai",
+      "password": "Parikh",
+      "status": "unblock"
+    },
+    {
+      "id": "1757659157045",
+      "email": "swayamparikh3@gmail.com",
+      "name": "Swayam Sachinbhai",
+      "password": "123456",
+      "status": "unblock"
+    },
+    {
+      "id": "1757659230652",
+      "email": "swayamparikh5@gmail.com",
+      "name": "Swayam Sachinbhai",
+      "password": "123456",
+      "status": "unblock"
+    },
+    {
+      "id": "1758113383623",
+      "email": "krushil.h.p@gmail.com",
+      "name": "Krushil Prajapati",
+      "password": "Krush#311",
+      "status": "unblock"
+    }
+  ],
+  "northIndia": {
+    "states": [
+      "Punjab",
+      "Haryana",
+      "Delhi",
+      "Himachal Pradesh",
+      "Uttarakhand",
+      "Uttar Pradesh"
+    ],
+    "places": [
+      {
+        "id": 1,
+        "name": "Jibhi, Himachal Pradesh",
+        "shortDesc": "Serene village in Tirthan Valley, perfect for offbeat stays",
+        "fullDesc": "Jibhi is a peaceful hamlet in Himachal’s Tirthan Valley, surrounded by pine forests and rivers. It is ideal for travelers seeking homestays, riverside camping, and offbeat trekking experiences away from the crowds.",
+        "photos": [
+          "https://img.hireacamp.com/2_7WrbAkT9S24f4ttuFwU3RZNIIZpCQwmFxa4d8w/fit-in/3840x3840/filters:quality(75)/uploads/626d34843492497794d9d6fdaa4dc96b.jpeg",
+          "/src/photo/jibhi2.jpeg",
+          "/src/photo/jibhi3.jpeg"
+        ],
+        "bestTime": "March to June (summer) and September to November (autumn)",
+        "weather": "Cool summers, chilly winters with snowfall, avoid heavy monsoons.",
+        "transportation": {
+          "byAir": "Bhuntar Airport (60 km) near Kullu is the closest airport",
+          "byTrain": "Joginder Nagar Railway Station (120 km) is the nearest railhead",
+          "byRoad": "Well connected by road from Kullu, Manali, and Aut Tunnel",
+          "localTransport": "Local taxis, rented bikes, and trekking paths are common"
+        },
+        "category": "Nature & Offbeat Stay"
+      },
+      {
+        "id": 2,
+        "name": "Chopta, Uttarakhand",
+        "shortDesc": "Known as Mini Switzerland of India, base for Tungnath trek",
+        "fullDesc": "Chopta is a picturesque hill station in Uttarakhand, popularly called the Mini Switzerland of India. It is the base for trekking to Tungnath Temple (highest Shiva temple) and Chandrashila Peak, offering panoramic Himalayan views.",
+        "photos": [
+          "/src/photo/chopta1.jpeg",
+          "/src/photo/chopta2.jpeg",
+          "/src/photo/chopta3.jpeg"
+        ],
+        "bestTime": "March to May (spring) and October to December (winter snow treks)",
+        "weather": "Pleasant summers, snowy winters, avoid monsoon due to landslides.",
+        "transportation": {
+          "byAir": "Jolly Grant Airport, Dehradun (226 km) is the nearest airport",
+          "byTrain": "Haridwar Railway Station (200 km) connects to major cities",
+          "byRoad": "Accessible by road from Rishikesh, Ukhimath, and Rudraprayag",
+          "localTransport": "Trekking, shared jeeps, and local guides available"
+        },
+        "category": "Adventure & Trekking"
+      },
+      {
+        "id": 3,
+        "name": "Pangot, Uttarakhand",
+        "shortDesc": "Birdwatcher’s paradise near Nainital",
+        "fullDesc": "Pangot is a small village near Nainital, known for its birdwatching opportunities. It is home to over 200 species of birds and offers forest trails, camping, and peaceful nature escapes away from city crowds.",
+        "photos": [
+          "/src/photo/pangot1.jpeg",
+          "/src/photo/pangot2.jpeg",
+          "/src/photo/pangot3.jpeg"
+        ],
+        "bestTime": "October to June (ideal for birdwatching)",
+        "weather": "Cool climate year-round, chilly winters, heavy rains in monsoon.",
+        "transportation": {
+          "byAir": "Pantnagar Airport (75 km) is the nearest airport",
+          "byTrain": "Kathgodam Railway Station (50 km) is the closest railhead",
+          "byRoad": "Easily accessible from Nainital (15 km drive)",
+          "localTransport": "Local taxis and guided birdwatching tours available"
+        },
+        "category": "Wildlife & Nature"
+      },
+      {
+        "id": 4,
+        "name": "Tirthan Valley, Himachal Pradesh",
+        "shortDesc": "Hidden valley with riverfront camps and trekking",
+        "fullDesc": "Tirthan Valley, located in Himachal Pradesh, is an untouched paradise known for riverfront camping, trout fishing, and treks to the Great Himalayan National Park. It is a haven for nature enthusiasts seeking peace and adventure.",
+        "photos": [
+          "/src/photo/tirthan1.jpeg",
+          "/src/photo/tirthan2.jpeg",
+          "/src/photo/tirthan3.jpeg"
+        ],
+        "bestTime": "March to June and September to November",
+        "weather": "Pleasant summers, cold winters, heavy rains during monsoon.",
+        "transportation": {
+          "byAir": "Bhuntar Airport (48 km) is the nearest airport",
+          "byTrain": "Chandigarh Railway Station (250 km) is the nearest major station",
+          "byRoad": "Well connected via road from Kullu, Manali, and Mandi",
+          "localTransport": "Local taxis, homestays, and trekking routes are available"
+        },
+        "category": "Nature & Adventure"
+      },
+      {
+        "id": 5,
+        "name": "Khajjiar, Himachal Pradesh",
+        "shortDesc": "Mini Switzerland of India, less crowded than Dalhousie",
+        "fullDesc": "Khajjiar is a charming hill station near Dalhousie, often referred to as the Mini Switzerland of India. Surrounded by dense deodar forests, meadows, and a central lake, it offers scenic beauty and adventure activities.",
+        "photos": [
+          "/src/photo/khajjiar1.jpeg",
+          "/src/photo/khajjiar2.jpeg",
+          "/src/photo/khajjiar3.jpeg"
+        ],
+        "bestTime": "March to June and September to November",
+        "weather": "Pleasant summers, snowy winters, avoid peak monsoons.",
+        "transportation": {
+          "byAir": "Gaggal Airport, Kangra (120 km) is the nearest airport",
+          "byTrain": "Pathankot Railway Station (118 km) is the closest railhead",
+          "byRoad": "Easily accessible via road from Dalhousie and Chamba",
+          "localTransport": "Taxis, pony rides, and short treks available locally"
+        },
+        "category": "Nature & Adventure"
+      },
+      {
+        "id": 6,
+        "name": "Spiti Valley (Langza & Kibber), Himachal Pradesh",
+        "shortDesc": "Remote villages, adventure, and stargazing in high-altitude desert",
+        "fullDesc": "Spiti Valley is a cold desert mountain valley in Himachal Pradesh, home to remote villages like Langza and Kibber. It is known for high-altitude treks, monasteries, fossil hunting, and some of the clearest night skies for stargazing in India.",
+        "photos": [
+          "/src/photo/spiti1.jpeg",
+          "/src/photo/spiti2.jpeg",
+          "/src/photo/spiti3.jpeg"
+        ],
+        "bestTime": "May to October (summer and autumn)",
+        "weather": "Cold desert climate, harsh winters with heavy snowfall, dry summers.",
+        "transportation": {
+          "byAir": "Bhuntar Airport (245 km) and Kullu-Manali route are commonly used",
+          "byTrain": "Shimla (415 km) is the nearest narrow-gauge railway station",
+          "byRoad": "Accessible via Manali or Shimla routes (long drives, high passes)",
+          "localTransport": "Local buses, shared taxis, and trekking routes available"
+        },
+        "category": "Adventure & Stargazing"
+      }
+    ]
+  },
+  "westIndia": {
+    "states": [
+      "Rajasthan",
+      "Gujarat",
+      "Maharashtra",
+      "Goa"
+    ],
+    "places": [
+      {
+        "id": 1,
+        "name": "Mount Abu, Rajasthan",
+        "shortDesc": "Rajasthan’s only hill station with serene lakes and temples",
+        "fullDesc": "Mount Abu, nestled in the Aravalli Range, is Rajasthan’s only hill station. Famous for Dilwara Jain Temples, Nakki Lake, and its cool climate, it offers a refreshing break from the desert heat of the state.",
+        "photos": [
+          "/src/photo/mount1.jpeg",
+          "/src/photo/mount2.jpeg",
+          "/src/photo/mount3.jpeg"
+        ],
+        "bestTime": "November to March (pleasant winters)",
+        "weather": "Mild summers, cold winters, occasional monsoon showers.",
+        "transportation": {
+          "byAir": "Udaipur Airport (185 km) is the nearest airport",
+          "byTrain": "Abu Road Railway Station (28 km) is the nearest railhead",
+          "byRoad": "Well connected by road to Udaipur, Jodhpur, and Ahmedabad",
+          "localTransport": "Taxis, auto-rickshaws, and rental bikes available"
+        },
+        "category": "Nature & Culture"
+      },
+      {
+        "id": 2,
+        "name": "Rann of Kutch, Gujarat",
+        "shortDesc": "White desert famous for Rann Utsav and salt plains",
+        "fullDesc": "The Rann of Kutch is a salt marsh desert in Gujarat, famous for the White Desert Festival (Rann Utsav). During full moon nights, the white salt desert glows magically. Visitors can also enjoy local handicrafts, folk dances, and camel rides.",
+        "photos": [
+          "/src/photo/kevadiya 1.jpeg",
+          "/src/photo/kevadiya 2.jpeg",
+          "/src/photo/kevadiya 3.jpeg"
+        ],
+        "bestTime": "October to February (Rann Utsav season)",
+        "weather": "Extremely hot summers, pleasant winters, avoid monsoon floods.",
+        "transportation": {
+          "byAir": "Bhuj Airport (86 km) is the nearest airport",
+          "byTrain": "Bhuj Railway Station (80 km) is the nearest railhead",
+          "byRoad": "Well connected by road from Bhuj and Ahmedabad",
+          "localTransport": "Jeeps, buses, and camel rides are available locally"
+        },
+        "category": "Desert & Culture"
+      },
+      {
+        "id": 3,
+        "name": "Saputara, Gujarat",
+        "shortDesc": "Hill station in the Sahyadri ranges with lake and gardens",
+        "fullDesc": "Saputara is Gujarat’s only hill station, located in the Sahyadri ranges. It offers boating at Saputara Lake, ropeway rides, tribal culture, and lush green gardens. Perfect for a short weekend getaway.",
+        "photos": [
+          "/src/photo/patan1.jpeg",
+          "/src/photo/patan2.jpeg",
+          "/src/photo/patan3.jpeg"
+        ],
+        "bestTime": "March to November (pleasant weather, greenery after monsoon)",
+        "weather": "Cool and breezy year-round, heavy rainfall in monsoon.",
+        "transportation": {
+          "byAir": "Surat Airport (156 km) is the nearest airport",
+          "byTrain": "Waghai Railway Station (50 km) is the nearest narrow-gauge station",
+          "byRoad": "Connected by road from Surat, Nashik, and Mumbai",
+          "localTransport": "Auto-rickshaws, taxis, and ropeway services available"
+        },
+        "category": "Nature & Culture"
+      },
+      {
+        "id": 4,
+        "name": "Amboli, Maharashtra",
+        "shortDesc": "Scenic hill station in the Western Ghats",
+        "fullDesc": "Amboli is a hidden hill station in Maharashtra’s Western Ghats, known for its waterfalls, dense forests, and misty climate. It is a paradise for monsoon lovers and nature enthusiasts.",
+        "photos": [
+          "/src/photo/amboli1.jpeg",
+          "/src/photo/amboli2.jpeg",
+          "/src/photo/amboli3.jpeg"
+        ],
+        "bestTime": "June to September (monsoon waterfalls) and November to February (cool winters)",
+        "weather": "Pleasant year-round, heavy rainfall in monsoon.",
+        "transportation": {
+          "byAir": "Dabolim Airport, Goa (90 km) is the nearest airport",
+          "byTrain": "Sawantwadi Railway Station (30 km) is the nearest railhead",
+          "byRoad": "Easily accessible from Goa, Kolhapur, and Pune",
+          "localTransport": "Taxis and private jeeps available locally"
+        },
+        "category": "Nature & Waterfalls"
+      },
+      {
+        "id": 5,
+        "name": "Mahabaleshwar, Maharashtra",
+        "shortDesc": "Popular hill station with strawberries and viewpoints",
+        "fullDesc": "Mahabaleshwar, in Maharashtra’s Satara district, is known for its strawberry farms, boating in Venna Lake, and viewpoints like Arthur’s Seat. It is one of the most popular hill stations in the Western Ghats.",
+        "photos": [
+          "/src/photo/malshej1.jpeg",
+          "/src/photo/malshej2.jpeg",
+          "/src/photo/malshej3.jpeg"
+        ],
+        "bestTime": "March to June (summer escape) and December to February (strawberry season)",
+        "weather": "Cool summers, chilly winters, heavy rainfall during monsoon.",
+        "transportation": {
+          "byAir": "Pune Airport (120 km) is the nearest airport",
+          "byTrain": "Wathar Railway Station (60 km) is the nearest railhead",
+          "byRoad": "Well connected from Pune, Mumbai, and Satara",
+          "localTransport": "Horse rides, taxis, and local buses available"
+        },
+        "category": "Hill Station & Nature"
+      },
+      {
+        "id": 6,
+        "name": "Chorla Ghat, Goa-Maharashtra-Karnataka Border",
+        "shortDesc": "Eco-tourism spot in the Western Ghats",
+        "fullDesc": "Chorla Ghat, located at the intersection of Goa, Maharashtra, and Karnataka, is an untouched eco-tourism destination. Surrounded by forests and waterfalls, it is perfect for trekking, birdwatching, and eco-stays.",
+        "photos": [
+          "/src/photo/lonar1.jpeg",
+          "/src/photo/lonar2.jpeg",
+          "/src/photo/lonar3.jpeg"
+        ],
+        "bestTime": "June to February (lush greenery post-monsoon)",
+        "weather": "Pleasant year-round, heavy rainfall in monsoon.",
+        "transportation": {
+          "byAir": "Dabolim Airport, Goa (65 km) is the nearest airport",
+          "byTrain": "Thivim Railway Station (40 km) is the nearest railhead",
+          "byRoad": "Accessible by road from Goa, Belgaum, and Sawantwadi",
+          "localTransport": "Eco-resorts arrange treks, jeeps, and guided tours"
+        },
+        "category": "Eco-tourism & Nature"
+      }
+    ]
+  },
+  "southIndia": {
+    "states": [
+      "Karnataka",
+      "Tamil Nadu",
+      "Kerala",
+      "Andhra Pradesh",
+      "Telangana"
+    ],
+    "places": [
+      {
+        "id": 1,
+        "name": "Araku Valley, Andhra Pradesh",
+        "shortDesc": "Coffee plantations, waterfalls, and caves in a scenic valley",
+        "fullDesc": "Araku Valley, located in the Eastern Ghats of Andhra Pradesh...",
+        "photos": [
+          "/src/photo/akura1.jpeg",
+          "/src/photo/akura2.jpeg",
+          "/src/photo/akura3.jpeg"
+        ],
+        "bestTime": "October to March (pleasant climate and clear views)",
+        "weather": "Mild summers, chilly winters, heavy rains during monsoon.",
+        "transportation": {
+          "byAir": "Visakhapatnam Airport (110 km) is the nearest airport",
+          "byTrain": "Araku Railway Station is well connected via scenic routes",
+          "byRoad": "Well connected by road from Visakhapatnam and Vizianagaram",
+          "localTransport": "Local taxis, auto-rickshaws, and buses available"
+        },
+        "category": "Nature & Culture"
+      },
+      {
+        "id": 2,
+        "name": "Agumbe, Karnataka",
+        "shortDesc": "Rainforest trek spot, also called 'Cherrapunji of South India'",
+        "fullDesc": "Agumbe is a rainforest region in Karnataka...",
+        "photos": [
+          "/src/photo/agumbe1.jpeg",
+          "/src/photo/agumbe2.jpeg",
+          "/src/photo/agumbe3.jpeg"
+        ],
+        "bestTime": "November to February (pleasant weather for trekking)",
+        "weather": "Heavy rainfall during monsoon, mild winters, humid summers.",
+        "transportation": {
+          "byAir": "Mangalore Airport (95 km) is the nearest airport",
+          "byTrain": "Udupi Railway Station (54 km) is the nearest station",
+          "byRoad": "Accessible by road from Shimoga, Udupi, and Mangalore",
+          "localTransport": "Local jeeps, guides, and trekking trails available"
+        },
+        "category": "Adventure & Rainforest"
+      },
+      {
+        "id": 3,
+        "name": "Kudremukh, Karnataka",
+        "shortDesc": "Trekking paradise with lush green peaks",
+        "fullDesc": "Kudremukh, meaning 'Horse Face' in Kannada, is a mountain range...",
+        "photos": [
+          "/src/photo/kundermukh1.jpeg",
+          "/src/photo/kundermukh2.jpeg",
+          "/src/photo/kundermukh3.jpeg"
+        ],
+        "bestTime": "October to February (ideal trekking season)",
+        "weather": "Cool and misty, heavy monsoon rains, mild summers.",
+        "transportation": {
+          "byAir": "Mangalore Airport (110 km) is the nearest airport",
+          "byTrain": "Mangalore Railway Station (100 km) is the nearest station",
+          "byRoad": "Accessible via road from Chikmagalur, Mangalore, and Udupi",
+          "localTransport": "Local jeeps and trekking guides available"
+        },
+        "category": "Adventure & Trekking"
+      },
+      {
+        "id": 4,
+        "name": "Vattakanal, Tamil Nadu",
+        "shortDesc": "Known as 'Little Israel', offbeat spot near Kodaikanal",
+        "fullDesc": "Vattakanal, a small village near Kodaikanal, is often called 'Little Israel' due to its popularity among Israeli travelers. It is known for its peaceful vibe, trekking trails, Dolphin’s Nose viewpoint, and organic cafés.",
+        "photos": [
+          "/src/photo/vattakanal1.jpeg",
+          "/src/photo/vattakanal2.jpeg",
+          "/src/photo/vattakanal3.jpeg"
+        ],
+        "bestTime": "October to March (best weather for trekking and sightseeing)",
+        "weather": "Cool climate year-round, chilly winters, misty monsoons.",
+        "transportation": {
+          "byAir": "Madurai Airport (120 km) is the nearest airport",
+          "byTrain": "Kodai Road Railway Station (80 km) is the closest station",
+          "byRoad": "Accessible by road from Kodaikanal (8 km away)",
+          "localTransport": "Local taxis, jeeps, and walking trails available"
+        },
+        "category": "Nature & Offbeat Stay"
+      },
+      {
+        "id": 5,
+        "name": "Gavi, Kerala",
+        "shortDesc": "Hidden forest destination inside Periyar Tiger Reserve",
+        "fullDesc": "Gavi is a hidden eco-tourism spot in Kerala, located inside the Periyar Tiger Reserve. It offers trekking, boating, camping, and wildlife watching experiences amidst dense forests and lakes.",
+        "photos": [
+          "/src/photo/gavi1.jpeg",
+          "/src/photo/gavi2.jpeg",
+          "/src/photo/gavi3.jpeg"
+        ],
+        "bestTime": "September to March (pleasant weather for eco-tourism)",
+        "weather": "Cool and misty year-round, heavy rains during monsoon.",
+        "transportation": {
+          "byAir": "Trivandrum Airport (185 km) and Kochi Airport (190 km) are nearby",
+          "byTrain": "Kottayam Railway Station (120 km) is the nearest station",
+          "byRoad": "Accessible by road from Pathanamthitta and Kumily",
+          "localTransport": "Eco-tourism jeeps, guides, and forest camps available"
+        },
+        "category": "Wildlife & Eco-Tourism"
+      },
+      {
+        "id": 6,
+        "name": "Hogenakkal Falls, Tamil Nadu",
+        "shortDesc": "Also called the 'Niagara of India'",
+        "fullDesc": "Hogenakkal Falls, located on the Kaveri River in Tamil Nadu, is a breathtaking waterfall often referred to as the 'Niagara of India'. It is popular for coracle boat rides, medicinal baths, and stunning natural beauty.",
+        "photos": [
+          "/src/photo/Hogenakkal1.jpeg",
+          "/src/photo/Hogenakkal2.jpeg",
+          "/src/photo/Hogenakkal3.jpeg"
+        ],
+        "bestTime": "October to February (post-monsoon season with good water flow)",
+        "weather": "Hot summers, heavy monsoons, pleasant winters.",
+        "transportation": {
+          "byAir": "Bengaluru Airport (150 km) is the nearest airport",
+          "byTrain": "Dharmapuri Railway Station (46 km) is the closest station",
+          "byRoad": "Well connected by road from Bengaluru, Salem, and Dharmapuri",
+          "localTransport": "Local taxis, coracle rides, and guides available"
+        },
+        "category": "Waterfalls & Adventure"
+      }
+    ]
+  },
+  "northeastIndia": {
+    "states": [
+      "Assam",
+      "Arunachal Pradesh",
+      "Manipur",
+      "Meghalaya",
+      "Mizoram",
+      "Nagaland",
+      "Tripura",
+      "Sikkim"
+    ],
+    "places": [
+      {
+        "id": 1,
+        "name": "Dzukou Valley, Nagaland/Manipur",
+        "shortDesc": "Carpet of seasonal flowers, one of the best trekking destinations in North-East India",
+        "fullDesc": "Dzukou Valley, located on the border of Nagaland and Manipur, is often called the 'Valley of Flowers of the North-East'. Famous for its seasonal bloom of lilies, rhododendrons, and wildflowers, the valley offers mesmerizing trekking trails through rolling green hills.",
+        "photos": [
+          "/src/photo/dzukou1.jpeg",
+          "/src/photo/dzukou2.jpeg",
+          "/src/photo/dzukou3.jpeg"
+        ],
+        "bestTime": "June to September (flower bloom season) and November to March (pleasant weather for trekking)",
+        "weather": "Summers are cool and pleasant, monsoons bring heavy rain but lush greenery, winters can be chilly with sub-zero temperatures.",
+        "transportation": {
+          "byAir": "Dimapur Airport (74 km from Kohima) is the nearest airport",
+          "byTrain": "Dimapur Railway Station (70 km) connects to Guwahati and major cities",
+          "byRoad": "From Kohima, the valley is about 20 km, trek starts at Viswema or Zakhama village",
+          "localTransport": "Trekking is the only way to reach the valley, guides and homestays available"
+        },
+        "category": "Adventure & Trekking"
+      },
+      {
+        "id": 2,
+        "name": "Mawlyngot, Meghalaya",
+        "shortDesc": "Offbeat tea garden village known for organic tea and serene landscapes",
+        "fullDesc": "Mawlyngot is a hidden village in Meghalaya famous for its organic tea plantations and peaceful surroundings. Located near Shillong, it offers an authentic experience of rural life, nature walks, and scenic beauty away from tourist crowds.",
+        "photos": [
+          "/src/photo/mawlyngot1.jpeg",
+          "/src/photo/mawlyngot2.jpeg",
+          "/src/photo/mawlyngot3.jpeg"
+        ],
+        "bestTime": "October to April (pleasant weather for tea garden tours)",
+        "weather": "Cool and pleasant throughout the year, monsoons bring heavy rainfall.",
+        "transportation": {
+          "byAir": "Shillong Airport (45 km) is the nearest airport",
+          "byTrain": "Guwahati Railway Station (120 km) is well connected to major cities",
+          "byRoad": "Accessible by road from Shillong via scenic routes",
+          "localTransport": "Taxis and local guides are available for exploring the village"
+        },
+        "category": "Nature & Village Experience"
+      },
+      {
+        "id": 3,
+        "name": "Ziro Valley, Arunachal Pradesh",
+        "shortDesc": "Pine-covered valley, home to the Apatani tribe and Ziro Music Festival",
+        "fullDesc": "Ziro Valley is one of Arunachal Pradesh’s most beautiful landscapes, covered with pine forests and rice fields. It is home to the Apatani tribe, known for their unique culture. The valley is also famous for hosting the annual Ziro Music Festival.",
+        "photos": [
+          "/src/photo/ziro1.jpeg",
+          "/src/photo/ziro2.jpeg",
+          "/src/photo/ziro3.jpeg"
+        ],
+        "bestTime": "March to October (best for weather and festivals)",
+        "weather": "Mild summers, heavy monsoons, and cold winters. Best avoided in peak rains.",
+        "transportation": {
+          "byAir": "Tezpur Airport (280 km) and Lilabari Airport (123 km) are the nearest airports",
+          "byTrain": "Naharlagun Railway Station (100 km) is the closest major station",
+          "byRoad": "Well-connected by road from Itanagar and Guwahati",
+          "localTransport": "Taxis, rented bikes, and shared jeeps are commonly used"
+        },
+        "category": "Culture & Festival"
+      },
+      {
+        "id": 4,
+        "name": "Unakoti, Tripura",
+        "shortDesc": "Ancient rock carvings and sculptures hidden in dense forest",
+        "fullDesc": "Unakoti is an archaeological wonder located in Tripura, famous for its massive rock-cut sculptures and carvings dating back to the 7th–9th centuries. Nestled within dense forests, it is both a spiritual and historical hidden gem.",
+        "photos": [
+          "/src/photo/unakoti1.jpeg",
+          "/src/photo/unakoti2.jpeg",
+          "/src/photo/unakoti3.jpeg"
+        ],
+        "bestTime": "October to March (cool and dry season)",
+        "weather": "Tropical climate, summers are hot, monsoons are humid with heavy rain.",
+        "transportation": {
+          "byAir": "Agartala Airport (178 km) is the nearest airport",
+          "byTrain": "Kumarghat Railway Station (20 km) is the closest station",
+          "byRoad": "Easily accessible via road from Kailashahar town (8 km)",
+          "localTransport": "Local jeeps and auto-rickshaws available from nearby towns"
+        },
+        "category": "Heritage & Adventure"
+      },
+      {
+        "id": 5,
+        "name": "Nongriat, Meghalaya",
+        "shortDesc": "Home to the famous Double Decker Living Root Bridge",
+        "fullDesc": "Nongriat is a remote village in Meghalaya, famous for its unique Double Decker Living Root Bridge, formed from the roots of rubber trees. The trek to Nongriat involves 3,500 steps down from Tyrna village, making it a challenging yet rewarding adventure in nature’s lap.",
+        "photos": [
+          "/src/photo/nongriat1.jpeg",
+          "/src/photo/nongriat2.jpeg",
+          "/src/photo/nongriat3.jpeg"
+        ],
+        "bestTime": "October to April (pleasant trekking weather)",
+        "weather": "Mild year-round, heavy rains during monsoon make trekking slippery.",
+        "transportation": {
+          "byAir": "Shillong Airport (70 km) and Guwahati Airport (170 km) are nearby",
+          "byTrain": "Guwahati Railway Station (170 km) is the nearest station",
+          "byRoad": "Accessible via road from Cherrapunji to Tyrna village (trek starts here)",
+          "localTransport": "Trekking is the only way to reach, guides available in Tyrna"
+        },
+        "category": "Adventure & Trekking"
+      },
+      {
+        "id": 6,
+        "name": "Mechuka, Arunachal Pradesh",
+        "shortDesc": "Hidden valley with Buddhist monasteries and stunning landscapes",
+        "fullDesc": "Mechuka, located near the Indo-China border, is a stunning valley surrounded by snow-capped mountains, rivers, and pine forests. It is home to ancient Buddhist monasteries and offers opportunities for trekking, river rafting, and cultural exploration of the Memba tribe.",
+        "photos": [
+          "/src/photo/mechuka1.jpeg",
+          "/src/photo/mechuka2.jpeg",
+          "/src/photo/mechuka3.jpeg"
+        ],
+        "bestTime": "October to March (clear skies and cool weather)",
+        "weather": "Cold winters with occasional snow, pleasant summers, heavy monsoon rains.",
+        "transportation": {
+          "byAir": "Dibrugarh Airport (385 km) is the nearest airport",
+          "byTrain": "Silapathar Railway Station (310 km) is the closest major station",
+          "byRoad": "Connected via road from Aalo (180 km), scenic mountain drive",
+          "localTransport": "Local taxis and homestay arrangements available"
+        },
+        "category": "Nature & Culture"
+      }
+    ]
+  },
+  "eastIndia": {
+    "states": [
+      "West Bengal",
+      "Odisha",
+      "Jharkhand",
+      "Bihar"
+    ],
+    "places": [
+      {
+        "id": 1,
+        "name": "Simlipal National Park, Odisha",
+        "shortDesc": "Dense forest reserve with waterfalls and tigers",
+        "fullDesc": "Simlipal National Park, located in Odisha, is a UNESCO Biosphere Reserve known for its lush forests, majestic waterfalls, and wildlife including tigers, elephants, and deer. It is a paradise for nature lovers and wildlife photographers.",
+        "photos": [
+          "/src/photo/simlipal1.jpeg",
+          "/src/photo/simlipal2.jpeg",
+          "/src/photo/simlipal3.jpeg"
+        ],
+        "bestTime": "November to March (cool weather, best for safaris)",
+        "weather": "Tropical climate, hot summers, heavy monsoons, cool winters.",
+        "transportation": {
+          "byAir": "Bhubaneswar Airport (270 km) is the nearest airport",
+          "byTrain": "Baripada Railway Station (50 km) is the closest railhead",
+          "byRoad": "Well connected by road from Bhubaneswar, Kolkata, and Baripada",
+          "localTransport": "Local jeeps and safari guides available"
+        },
+        "category": "Wildlife & Nature"
+      },
+      {
+        "id": 2,
+        "name": "Daringbadi, Odisha",
+        "shortDesc": "\"Kashmir of Odisha\", hill station with pine forests",
+        "fullDesc": "Daringbadi is a hill station in Odisha often called the \"Kashmir of Odisha\". Surrounded by pine forests, coffee gardens, and valleys, it offers cool weather, waterfalls, and an offbeat hill retreat experience.",
+        "photos": [
+          "/src/photo/daringbadi1.jpeg",
+          "/src/photo/daringbadi2.jpeg",
+          "/src/photo/daringbadi3.jpeg"
+        ],
+        "bestTime": "October to March (pleasant weather, ideal for sightseeing)",
+        "weather": "Cool summers, chilly winters, heavy rainfall in monsoons.",
+        "transportation": {
+          "byAir": "Bhubaneswar Airport (250 km) is the nearest airport",
+          "byTrain": "Brahmapur Railway Station (120 km) is the closest station",
+          "byRoad": "Well connected by road from Berhampur and Bhubaneswar",
+          "localTransport": "Local taxis, jeeps, and buses available"
+        },
+        "category": "Hill Station & Nature"
+      },
+      {
+        "id": 3,
+        "name": "Netarhat, Jharkhand",
+        "shortDesc": "Offbeat hill station famous for sunrise and sunset views",
+        "fullDesc": "Netarhat, also known as the \"Queen of Chotanagpur\", is an offbeat hill station in Jharkhand. Surrounded by forests and hills, it is best known for breathtaking sunrise and sunset views and peaceful retreats.",
+        "photos": [
+          "/src/photo/netarhat 1.jpeg",
+          "/src/photo/netarhat 2.jpeg",
+          "/src/photo/netarhat 3.jpeg"
+        ],
+        "bestTime": "October to March (pleasant weather for sightseeing)",
+        "weather": "Mild summers, cold winters, heavy rains in monsoon.",
+        "transportation": {
+          "byAir": "Ranchi Airport (156 km) is the nearest airport",
+          "byTrain": "Lohardaga Railway Station (60 km) is the closest station",
+          "byRoad": "Connected by road from Ranchi, Daltonganj, and Lohardaga",
+          "localTransport": "Local taxis and buses available"
+        },
+        "category": "Hill Station & Scenic Views"
+      },
+      {
+        "id": 4,
+        "name": "Lepchajagat, West Bengal",
+        "shortDesc": "Misty forests near Darjeeling, perfect for solitude",
+        "fullDesc": "Lepchajagat is a small village near Darjeeling, surrounded by misty pine and rhododendron forests. It offers stunning views of Kanchenjunga and is an ideal spot for solitude and birdwatching away from the tourist rush.",
+        "photos": [
+          "/src/photo/lepchajagat1.jpeg",
+          "/src/photo/lepchajagat2.jpeg",
+          "/src/photo/lepchajagat3.jpeg"
+        ],
+        "bestTime": "October to April (clear skies, mountain views)",
+        "weather": "Cool climate year-round, chilly winters, foggy monsoons.",
+        "transportation": {
+          "byAir": "Bagdogra Airport (75 km) is the nearest airport",
+          "byTrain": "New Jalpaiguri Railway Station (85 km) is the closest station",
+          "byRoad": "Accessible by road from Darjeeling (19 km away)",
+          "localTransport": "Local taxis, jeeps, and walking trails available"
+        },
+        "category": "Nature & Scenic Views"
+      },
+      {
+        "id": 5,
+        "name": "Susunia Hills, West Bengal",
+        "shortDesc": "Rock climbing and ancient carvings in a scenic setting",
+        "fullDesc": "Susunia Hills in Bankura district, West Bengal, is known for its rock climbing spots, trekking trails, and ancient stone carvings. It is a mix of adventure and history, surrounded by forests and natural springs.",
+        "photos": [
+          "/src/photo/susunia1.jpeg",
+          "/src/photo/susunia2.jpeg",
+          "/src/photo/susunia3.jpeg"
+        ],
+        "bestTime": "October to March (best for trekking and outdoor activities)",
+        "weather": "Hot summers, pleasant winters, heavy rainfall in monsoon.",
+        "transportation": {
+          "byAir": "Netaji Subhash Chandra Bose Airport, Kolkata (200 km)",
+          "byTrain": "Bankura Railway Station (30 km) is the nearest railhead",
+          "byRoad": "Easily accessible via road from Bankura and Bishnupur",
+          "localTransport": "Local jeeps, autos, and trekking routes available"
+        },
+        "category": "Adventure & Heritage"
+      },
+      {
+        "id": 6,
+        "name": "Mayurbhanj, Odisha",
+        "shortDesc": "Untouched tribal land with waterfalls and forests",
+        "fullDesc": "Mayurbhanj, located in Odisha, is an unexplored region known for its tribal culture, ancient temples, and scenic waterfalls like Barehipani and Joranda inside Simlipal National Park. It offers a blend of culture, history, and natural beauty.",
+        "photos": [
+          "/src/photo/mayurbhanj1.jpeg",
+          "/src/photo/mayurbhanj2.jpeg",
+          "/src/photo/mayurbhanj3.jpeg"
+        ],
+        "bestTime": "November to March (cool and comfortable climate)",
+        "weather": "Tropical climate, hot summers, rainy monsoons, cool winters.",
+        "transportation": {
+          "byAir": "Bhubaneswar Airport (270 km) is the nearest airport",
+          "byTrain": "Baripada Railway Station is the nearest station",
+          "byRoad": "Well connected via road from Baripada, Balasore, and Bhubaneswar",
+          "localTransport": "Local buses, jeeps, and guides available"
+        }
+      }
+    ]
+  }
+}
